@@ -20,6 +20,14 @@ the one marked non full is up to chapter two and doesnt include the full story b
 
 # IF ANY BUGS OR INCONSTICYS ARE FOUND PLEASE REPORT THEM AS AN ISSUE WITH A PHOTO FOR INCONSICYS AND A HOW TO RECREATE THE BUG IF ITS A BUG
 
+# Controls
+3d space:
+abxy or touch pad for looking
+touch pad for clicking 
+tumb stick for moving
+battle:
+touch pad for choosing drinking etc or tumb stick plus abxy (untestested)
+
 # COPYING MY ALL OF MY CODE
 
 please dont T^T by copying i mean just downloading the repo and saying its your own however if you wish to copy the code or use it in another one of your own projects go ahead just please credit me if you are going to copy a large chunk of my code
