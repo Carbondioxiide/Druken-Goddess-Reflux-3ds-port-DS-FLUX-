@@ -32,6 +32,8 @@ touch pad for choosing drinking etc or tumb stick plus abxy (untestested)
 
 please dont T^T by copying i mean just downloading the repo and saying its your own however if you wish to copy the code or use it in another one of your own projects go ahead just please credit me if you are going to copy a large chunk of my code
 
+# AI USAGE
+NO ai was used in the creation of code or assets it was only used in the form of translating guides and documentation from English to my native language in the form of google translate im sorry 
 # Known issues 
 clipping trough the bar volume controls not working missing 3ds music desapearing animtion issues still drinking a drink after breaking one  the brown gradent is a hopefully temp place holder text clipping into each other the endings look funny i am aware and im working on improving how they look and play out you may encounter a green screen or a anim thats off or somthing off you can enter the door more then once and debug menu is enabled however ill keep that control a secert its there because of how bad i was at the game lol another missing thing is the notes system im working on that too
 
