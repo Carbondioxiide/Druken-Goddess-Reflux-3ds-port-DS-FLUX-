@@ -11,7 +11,7 @@ use the installer to build a .cia file to install it onto your 3ds using your le
 [devkitPro 3ds-dev](https://devkitpro.org/wiki/Getting_Started) Python 3.10 or later Make FFmpeg and curl 6 GB of temporary space.
 why are there two build installers 
 
-the one marked full is the experamental part but includes the whole story without the notes (this one is not finish i was ment to finish it but its way over my head if my honest and it will take me a minuim of two to three weeks)
+the one marked full is the experamental part but includes the whole story without the notes (this one is not finish i was ment to finish it but its way over my head if my honest and it will take me a minuim of two to three weeks im so sorry to have disapointed you)
 
 the one marked non full is up to chapter two and doesnt include the full story but is the most stable (this is out and is a slice of unfinished content im uploading so that people have something to play and rate and help me with while i work on the rest of the game)
 
