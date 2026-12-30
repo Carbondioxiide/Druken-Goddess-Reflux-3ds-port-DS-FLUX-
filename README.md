@@ -8,8 +8,12 @@ use the installer to build a .cia file to install it onto your 3ds using your le
 
 # REQUIREMENTS 
 [devkitPro 3ds-dev](https://devkitpro.org/wiki/Getting_Started) Python 3.10 or later Make FFmpeg and curl 6 GB of temporary space.
+why are there two build installers 
 
-IF ANY BUGS OR INCONSTICYS ARE FOUND PLEASE REPORT THEM AS AN ISSUE WITH A PHOTO FOR INCONSICYS AND A HOW TO RECREATE THE BUG IF ITS A BUG
+the one marked full is the experamental part but includes the whole story etc
+the one marked non full is up to chapter two and doesnt include the full story but is the most stable
+
+# IF ANY BUGS OR INCONSTICYS ARE FOUND PLEASE REPORT THEM AS AN ISSUE WITH A PHOTO FOR INCONSICYS AND A HOW TO RECREATE THE BUG IF ITS A BUG
 
 # Known issues clipping trough the bar volume controls not working missing 3ds music desapearing animtion issues still drinking a drink after breaking one level 3 and 4 camera effects are temp place holders the brown gradent is a hopefully temp place holder text clipping into each other the endings look funny i am aware and im working on improving how they look and play out you may encounter a green screen or a anim thats off or somthing off you can enter the door more then once and debug menu is enabled however ill keep that control a secert its there because of how bad i was at the game lol another missing thing is the notes system im working on that too
 
