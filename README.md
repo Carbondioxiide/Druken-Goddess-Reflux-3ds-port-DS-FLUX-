@@ -48,4 +48,4 @@ https://www.reddit.com/r/3DSPorts/comments/1yuf1l7/drunken_goddess_reflux_portde
 All rights to the original game, including its characters, artwork, music, storyline, dialogue, and other original assets, belong to their respective copyright holders.
 This project is not affiliated with, sponsored by, or endorsed by the original developers, publishers, or Nintendo.
 No ownership of the original intellectual property is claimed. Full credit and recognition are given to the original creators.
-If any copyright holder has concerns regarding this project, they are encouraged to contact the me directly.
+If any copyright holder has concerns regarding this project, they are encouraged to contact me directly.
