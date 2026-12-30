@@ -11,7 +11,7 @@ use the installer to build a .cia file to install it onto your 3ds using your le
 [devkitPro 3ds-dev](https://devkitpro.org/wiki/Getting_Started) Python 3.10 or later Make FFmpeg and curl 6 GB of temporary space.
 why are there two build installers 
 
-the one marked full is the experamental part but includes the whole story etc
+the one marked full is the experamental part but includes the whole story without the notes
 
 the one marked non full is up to chapter two and doesnt include the full story but is the most stable (This is as is) so no more updates are coming to the non full version
 
