@@ -2,6 +2,7 @@
 This project is not affiliated with or endorsed by the original developers. Full credit goes to the original creators for their work.
 This is a build of Druken goddess reflux i had demade for the 3ds this project is the aims to have the full game and all 
 The goal of this early playtest is to see real world performace and the diffrent prespectives of people on the changes and to give something while i contuine working on the build
+you are installing this at your own risk be warned
 
 # GAME ASSETS ARE NOT PROVIDED
 use the installer to build a .cia file to install it onto your 3ds using your legal copy of druken goddess relux on steam NO GAME ASSETS are provided in the build 
