@@ -1,0 +1,57 @@
+typedef struct { const unsigned char *frames; int count,fps; } Flip;
+static const unsigned char fam_Bottle_frames[]={0,0,0,0,0,0,1,2,3,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,7,7,8,9,10,0,0,0,0,0,0,0,0};
+static const Flip fam_Bottle={fam_Bottle_frames,42,24.0};
+static const unsigned char fam_Rule_frames[]={11,11,11,11,11,11,12,13,14,15,15,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,17,17,18,18,19,20,21,11,11,11,11,11,11,11,11};
+static const Flip fam_Rule={fam_Rule_frames,42,24.0};
+static const unsigned char fam_Card_frames[]={0,0,0,0,0,0,1,2,22,23,23,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,25,25,26,26,27,9,10,0,0,0,0,0,0,0,0};
+static const Flip fam_Card={fam_Card_frames,42,24.0};
+static const unsigned char fx_CONFUSE_frames[]={28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62};
+static const Flip fx_CONFUSE={fx_CONFUSE_frames,35,15};
+static const unsigned char fx_HAMMER_frames[]={63,64,65,65,65,66,66,67,67,68,68,69};
+static const Flip fx_HAMMER={fx_HAMMER_frames,12,24.0};
+static const unsigned char fx_FIRE_frames[]={70,71,71,72,72,72,73,73,74,74,74,75,75,76,76,76,77,77,77,78,78,79,79,80,80,81,81,82,83,84,84,85,85,85,86};
+static const Flip fx_FIRE={fx_FIRE_frames,35,24.0};
+static const unsigned char fx_SMOKE_frames[]={87,87,88,89,90,90,91,92,92,92,93,93,93,69,69,69,69,69,69,69,69,69,69};
+static const Flip fx_SMOKE={fx_SMOKE_frames,23,15};
+static const unsigned char fx_THUNDER_frames[]={94,95,96,96,69,97,97,98,69,99,100,69,101,101,102,69,103,103,69,104,104,69,105,105,69};
+static const Flip fx_THUNDER={fx_THUNDER_frames,25,15};
+typedef struct { const char *path,*text; float duration; } PowerLine;
+static const PowerLine first_rule={"romfs:/story_BATTLE_F-TRICK_FIRST_000.pcm",@BATTLE_F-TRICK_FIRST_000@,6.795f};
+static const struct { const Flip *flip; const char *sound,*description; PowerLine lines[2]; } rule_data[20]={
+[1]={&fam_Rule,"romfs:/story_FemmeTrick_Rule.pcm",@SYS_01RUL_01_01@,{{"romfs:/story_BATTLE_F-TRICK_DOUBLE_000.pcm",@BATTLE_F-TRICK_DOUBLE_000@,2.064f},{"romfs:/story_BATTLE_F-TRICK_DOUBLE_010.pcm",@BATTLE_F-TRICK_DOUBLE_010@,2.315f}}},
+[2]={&fam_Rule,"romfs:/story_FemmeTrick_Rule.pcm",@SYS_01RUL_02_01@,{{"romfs:/story_BATTLE_F-TRICK_TRIPLE_000.pcm",@BATTLE_F-TRICK_TRIPLE_000@,2.150f},{"romfs:/story_BATTLE_F-TRICK_TRIPLE_010.pcm",@BATTLE_F-TRICK_TRIPLE_010@,2.517f}}},
+[3]={&fam_Bottle,"romfs:/story_FemmeTrick_Bottle.pcm",@SYS_01RUL_03_01@,{{"romfs:/story_BATTLE_F-TRICK_CHASER_000.pcm",@BATTLE_F-TRICK_CHASER_000@,2.293f},{"romfs:/story_BATTLE_F-TRICK_CHASER_010.pcm",@BATTLE_F-TRICK_CHASER_010@,2.656f}}},
+[4]={&fam_Bottle,"romfs:/story_FemmeTrick_Bottle.pcm",@SYS_01RUL_04_01@,{{"romfs:/story_BATTLE_F-TRICK_SPIRYTUS_000.pcm",@BATTLE_F-TRICK_SPIRYTUS_000@,3.109f},{"romfs:/story_BATTLE_F-TRICK_SPIRYTUS_010.pcm",@BATTLE_F-TRICK_SPIRYTUS_010@,1.755f}}},
+[5]={&fam_Bottle,"romfs:/story_FemmeTrick_Bottle.pcm",@SYS_01RUL_05_01@,{{"romfs:/story_BATTLE_F-TRICK_SEVEN_000.pcm",@BATTLE_F-TRICK_SEVEN_000@,3.195f},{"romfs:/story_BATTLE_F-TRICK_SEVEN_010.pcm",@BATTLE_F-TRICK_SEVEN_010@,2.176f}}},
+[6]={&fam_Bottle,"romfs:/story_FemmeTrick_Bottle.pcm",@SYS_01RUL_06_01@,{{"romfs:/story_BATTLE_F-TRICK_ASTARQUIL_000.pcm",@BATTLE_F-TRICK_ASTARQUIL_000@,3.392f},{"romfs:/story_BATTLE_F-TRICK_ASTARQUIL_010.pcm",@BATTLE_F-TRICK_ASTARQUIL_010@,3.488f}}},
+[7]={&fam_Card,"romfs:/story_FemmeTrick_Card.pcm",@SYS_01RUL_07_01@,{{"romfs:/story_BATTLE_F-TRICK_CHAOS_000.pcm",@BATTLE_F-TRICK_CHAOS_000@,2.623f},{"romfs:/story_BATTLE_F-TRICK_CHAOS_010.pcm",@BATTLE_F-TRICK_CHAOS_010@,3.093f}}},
+[8]={&fam_Bottle,"romfs:/story_FemmeTrick_Bottle.pcm",@SYS_01RUL_08_01@,{{"romfs:/story_BATTLE_F-TRICK_SUDDENDEATH_000.pcm",@BATTLE_F-TRICK_SUDDENDEATH_000@,3.771f},{"romfs:/story_BATTLE_F-TRICK_SUDDENDEATH_010.pcm",@BATTLE_F-TRICK_SUDDENDEATH_010@,3.787f}}},
+[9]={&fam_Card,"romfs:/story_FemmeTrick_Card.pcm",@SYS_01RUL_09_01@,{{"romfs:/story_BATTLE_F-TRICK_FOG_000.pcm",@BATTLE_F-TRICK_FOG_000@,2.800f},{"romfs:/story_BATTLE_F-TRICK_FOG_010.pcm",@BATTLE_F-TRICK_FOG_010@,3.632f}}},
+[11]={&fam_Bottle,"romfs:/story_FemmeTrick_Bottle.pcm",@SYS_01RUL_11_01@,{{"romfs:/story_BATTLE_F-TRICK_ARMAGEDDON_000.pcm",@BATTLE_F-TRICK_ARMAGEDDON_000@,3.328f},{"romfs:/story_BATTLE_F-TRICK_ARMAGEDDON_010.pcm",@BATTLE_F-TRICK_ARMAGEDDON_010@,2.288f}}},
+[12]={&fam_Card,"romfs:/story_FemmeTrick_Card.pcm",@SYS_01RUL_12_01@,{{"romfs:/story_BATTLE_F-TRICK_LIMIT_000.pcm",@BATTLE_F-TRICK_LIMIT_000@,2.597f},{"romfs:/story_BATTLE_F-TRICK_LIMIT_010.pcm",@BATTLE_F-TRICK_LIMIT_010@,2.432f}}},
+[13]={&fam_Rule,"romfs:/story_FemmeTrick_Rule.pcm",@SYS_01RUL_13_01@,{{"romfs:/story_BATTLE_F-TRICK_DECREE_000.pcm",@BATTLE_F-TRICK_DECREE_000@,2.032f},{"romfs:/story_BATTLE_F-TRICK_DECREE_010.pcm",@BATTLE_F-TRICK_DECREE_010@,2.971f}}},
+[14]={&fam_Rule,"romfs:/story_FemmeTrick_Rule.pcm",@SYS_01RUL_14_01@,{{"romfs:/story_BATTLE_F-TRICK_LAST_000.pcm",@BATTLE_F-TRICK_LAST_000@,1.957f},{"romfs:/story_BATTLE_F-TRICK_LAST_010.pcm",@BATTLE_F-TRICK_LAST_010@,2.171f}}},
+[15]={&fam_Card,"romfs:/story_FemmeTrick_Card.pcm",@SYS_01RUL_15_01@,{{"romfs:/story_BATTLE_F-TRICK_HANGOVER_000.pcm",@BATTLE_F-TRICK_HANGOVER_000@,3.504f},{"romfs:/story_BATTLE_F-TRICK_HANGOVER_010.pcm",@BATTLE_F-TRICK_HANGOVER_010@,2.391f}}},
+[16]={&fam_Card,"romfs:/story_FemmeTrick_Card.pcm",@SYS_01RUL_16_01@,{{"romfs:/story_BATTLE_F-TRICK_BLIND_000.pcm",@BATTLE_F-TRICK_BLIND_000@,3.579f},{"romfs:/story_BATTLE_F-TRICK_BLIND_010.pcm",@BATTLE_F-TRICK_BLIND_010@,2.725f}}},
+[17]={&fam_Rule,"romfs:/story_FemmeTrick_Rule.pcm",@SYS_01RUL_17_01@,{{"romfs:/story_BATTLE_F-TRICK_BLESS_000.pcm",@BATTLE_F-TRICK_BLESS_000@,3.424f},{"romfs:/story_BATTLE_F-TRICK_BLESS_010.pcm",@BATTLE_F-TRICK_BLESS_010@,3.131f}}},
+[18]={&fam_Card,"romfs:/story_FemmeTrick_Card.pcm",@SYS_01RUL_18_01@,{{"romfs:/story_BATTLE_F-TRICK_NG_000.pcm",@BATTLE_F-TRICK_NG_000@,5.291f},{"romfs:/story_BATTLE_F-TRICK_NG_010.pcm",@BATTLE_F-TRICK_NG_010@,2.082f}}},
+[19]={&fam_Rule,"romfs:/story_FemmeTrick_Rule.pcm",@SYS_01RUL_19_01@,{{"romfs:/story_BATTLE_F-TRICK_TAX_000.pcm",@BATTLE_F-TRICK_TAX_000@,2.250f},{"romfs:/story_BATTLE_F-TRICK_TAX_010.pcm",@BATTLE_F-TRICK_TAX_010@,2.949f}}},
+};
+static const struct { const char *sound,*description[4]; PowerLine reaction[4]; } trick_data[]={
+{"romfs:/story_Trick_Lighter.pcm",{@SYS_00TRK_01_01@,@SYS_00TRK_01_02@,@SYS_00TRK_01_03@,@SYS_00TRK_01_04@},{{"romfs:/story_BATTLE_TRICK_CHECK_000.pcm",@BATTLE_TRICK_CHECK_000@,1.173f},{"romfs:/story_BATTLE_TRICK_CHECK_010.pcm",@BATTLE_TRICK_CHECK_010@,2.219f},{"romfs:/story_BATTLE_TRICK_CHECK_020.pcm",@BATTLE_TRICK_CHECK_020@,1.216f},{"romfs:/story_BATTLE_TRICK_CHECK_030.pcm",@BATTLE_TRICK_CHECK_030@,0.840f}}},
+{"romfs:/story_Trick_TwoHand.pcm",{@SYS_00TRK_02_01@,@SYS_00TRK_02_02@,@SYS_00TRK_02_03@,@SYS_00TRK_02_04@},{{"romfs:/story_BATTLE_TRICK_TWOHAND_000.pcm",@BATTLE_TRICK_TWOHAND_000@,1.771f},{"romfs:/story_BATTLE_TRICK_TWOHAND_010.pcm",@BATTLE_TRICK_TWOHAND_010@,2.069f},{"romfs:/story_BATTLE_TRICK_TWOHAND_020.pcm",@BATTLE_TRICK_TWOHAND_020@,1.867f},{"romfs:/story_BATTLE_TRICK_TWOHAND_030.pcm",@BATTLE_TRICK_TWOHAND_030@,1.984f}}},
+{"romfs:/story_Trick_IcePick.pcm",{@SYS_00TRK_03_01@,@SYS_00TRK_03_02@,@SYS_00TRK_03_03@,@SYS_00TRK_03_04@},{{"romfs:/story_BATTLE_TRICK_COOLDOWN_000.pcm",@BATTLE_TRICK_COOLDOWN_000@,1.589f},{"romfs:/story_BATTLE_TRICK_COOLDOWN_010.pcm",@BATTLE_TRICK_COOLDOWN_010@,1.749f},{"romfs:/story_BATTLE_TRICK_COOLDOWN_020.pcm",@BATTLE_TRICK_COOLDOWN_020@,1.835f},{"romfs:/story_BATTLE_TRICK_COOLDOWN_030.pcm",@BATTLE_TRICK_COOLDOWN_030@,1.984f}}},
+{"romfs:/story_Trick_DemonBlessing.pcm",{@SYS_00TRK_04_01@,@SYS_00TRK_04_02@,@SYS_00TRK_04_03@,@SYS_00TRK_04_04@},{{"romfs:/story_BATTLE_TRICK_DEMONBLESSING_000.pcm",@BATTLE_TRICK_DEMONBLESSING_000@,2.455f},{"romfs:/story_BATTLE_TRICK_DEMONBLESSING_010.pcm",@BATTLE_TRICK_DEMONBLESSING_010@,2.533f},{"romfs:/story_BATTLE_TRICK_DEMONBLESSING_020.pcm",@BATTLE_TRICK_DEMONBLESSING_020@,2.745f},{"romfs:/story_BATTLE_TRICK_DEMONBLESSING_030.pcm",@BATTLE_TRICK_DEMONBLESSING_030@,2.461f}}},
+{"romfs:/story_Trick_Bell.pcm",{@SYS_00TRK_05_01@,@SYS_00TRK_05_02@,@SYS_00TRK_05_03@,@SYS_00TRK_05_04@},{{"romfs:/story_BATTLE_TRICK_MADNESSBELL_000.pcm",@BATTLE_TRICK_MADNESSBELL_000@,1.803f},{"romfs:/story_BATTLE_TRICK_MADNESSBELL_010.pcm",@BATTLE_TRICK_MADNESSBELL_010@,2.123f},{"romfs:/story_BATTLE_TRICK_MADNESSBELL_020.pcm",@BATTLE_TRICK_MADNESSBELL_020@,2.069f},{"romfs:/story_BATTLE_TRICK_MADNESSBELL_030.pcm",@BATTLE_TRICK_MADNESSBELL_030@,2.688f}}},
+{"romfs:/story_Trick_Hammer.pcm",{@SYS_00TRK_06_01@,@SYS_00TRK_06_02@,@SYS_00TRK_06_03@,@SYS_00TRK_06_04@},{{"romfs:/story_BATTLE_TRICK_BREAKTHROUGH_000.pcm",@BATTLE_TRICK_BREAKTHROUGH_000@,2.637f},{"romfs:/story_BATTLE_TRICK_BREAKTHROUGH_010.pcm",@BATTLE_TRICK_BREAKTHROUGH_010@,2.556f},{"romfs:/story_BATTLE_TRICK_BREAKTHROUGH_020.pcm",@BATTLE_TRICK_BREAKTHROUGH_020@,2.334f},{"romfs:/story_BATTLE_TRICK_BREAKTHROUGH_030.pcm",@BATTLE_TRICK_BREAKTHROUGH_030@,2.289f}}},
+{"romfs:/story_Trick_Doping.pcm",{@SYS_00TRK_07_01@,@SYS_00TRK_07_02@,@SYS_00TRK_07_03@,@SYS_00TRK_07_04@},{{"romfs:/story_BATTLE_TRICK_DOPING_000.pcm",@BATTLE_TRICK_DOPING_000@,2.027f},{"romfs:/story_BATTLE_TRICK_DOPING_010.pcm",@BATTLE_TRICK_DOPING_010@,1.899f},{"romfs:/story_BATTLE_TRICK_DOPING_020.pcm",@BATTLE_TRICK_DOPING_020@,2.069f},{"romfs:/story_BATTLE_TRICK_DOPING_030.pcm",@BATTLE_TRICK_DOPING_030@,2.048f}}},
+{"romfs:/story_Cointoss.pcm",{@SYS_00TRK_08_01@,@SYS_00TRK_08_02@,@SYS_00TRK_08_03@,@SYS_00TRK_08_04@},{{"romfs:/story_BATTLE_TRICK_HEAVENHELL_000.pcm",@BATTLE_TRICK_HEAVENHELL_000@,2.677f},{"romfs:/story_BATTLE_TRICK_HEAVENHELL_010.pcm",@BATTLE_TRICK_HEAVENHELL_010@,2.165f},{"romfs:/story_BATTLE_TRICK_HEAVENHELL_020.pcm",@BATTLE_TRICK_HEAVENHELL_020@,2.544f},{"romfs:/story_BATTLE_TRICK_HEAVENHELL_030.pcm",@BATTLE_TRICK_HEAVENHELL_030@,2.976f}}},
+{"romfs:/story_T_PLAYER_PUKEYKISS_A_SE.pcm",{@SYS_00TRK_09_01@,@SYS_00TRK_09_02@,@SYS_00TRK_09_03@,@SYS_00TRK_09_04@},{{"romfs:/story_BATTLE_TRICK_PUKEYKISS_000.pcm",@BATTLE_TRICK_PUKEYKISS_020@,12.250f},{"romfs:/story_BATTLE_TRICK_PUKEYKISS_010.pcm",@BATTLE_TRICK_PUKEYKISS_010@,12.250f},{"romfs:/story_BATTLE_TRICK_PUKEYKISS_020.pcm",@BATTLE_TRICK_PUKEYKISS_020@,12.250f},{"romfs:/story_BATTLE_TRICK_PUKEYKISS_030.pcm",@BATTLE_TRICK_PUKEYKISS_030@,12.250f}}},
+{"romfs:/story_Trick_ResetShot.pcm",{@SYS_00TRK_10_01@,@SYS_00TRK_10_02@,@SYS_00TRK_10_03@,@SYS_00TRK_10_04@},{{"romfs:/story_BATTLE_TRICK_RESETSHOT_000.pcm",@BATTLE_TRICK_RESETSHOT_000@,2.123f},{"romfs:/story_BATTLE_TRICK_RESETSHOT_010.pcm",@BATTLE_TRICK_RESETSHOT_010@,1.760f},{"romfs:/story_BATTLE_TRICK_RESETSHOT_020.pcm",@BATTLE_TRICK_RESETSHOT_020@,2.080f},{"romfs:/story_BATTLE_TRICK_RESETSHOT_030.pcm",@BATTLE_TRICK_RESETSHOT_030@,1.877f}}},
+};
+static const struct { float first,second,end; const char *reply; } kiss_dialogue[]={
+{1.5,4.2,9.25,@BATTLE_TRICK_PUKEYKISS_001@},
+{1.3,4.25,9.45,@BATTLE_TRICK_PUKEYKISS_011@},
+{1.35,4.25,9.85,@BATTLE_TRICK_PUKEYKISS_021@},
+{1.35,4.25,9.2,@BATTLE_TRICK_PUKEYKISS_031@},
+};
