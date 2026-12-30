@@ -10,4 +10,4 @@ use the installer to build a .cia file to install it onto your 3ds using your le
 
 IF ANY BUGS OR INCONSTICYS ARE FOUND PLEASE REPORT THEM AS AN ISSUE WITH A PHOTO FOR INCONSICYS AND A HOW TO RECREATE THE BUG IF ITS A BUG
 
-# Known issues clipping trough the bar volume controls not working missing 3ds music desapearing animtion issues 
+# Known issues clipping trough the bar volume controls not working missing 3ds music desapearing animtion issues still drinking a drink after breaking one
