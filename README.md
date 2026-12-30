@@ -11,6 +11,7 @@ use the installer to build a .cia file to install it onto your 3ds using your le
 why are there two build installers 
 
 the one marked full is the experamental part but includes the whole story etc
+
 the one marked non full is up to chapter two and doesnt include the full story but is the most stable
 
 # IF ANY BUGS OR INCONSTICYS ARE FOUND PLEASE REPORT THEM AS AN ISSUE WITH A PHOTO FOR INCONSICYS AND A HOW TO RECREATE THE BUG IF ITS A BUG
