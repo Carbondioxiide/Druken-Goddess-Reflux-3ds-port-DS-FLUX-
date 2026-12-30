@@ -7,3 +7,5 @@ use the installer to build a .cia file to install it onto your 3ds using your le
 
 # REQUIREMENTS 
 [devkitPro 3ds-dev](https://devkitpro.org/wiki/Getting_Started) Python 3.10 or later Make FFmpeg and curl 6 GB of temporary space.
+
+IF ANY BUGS OR INCONSTICYS ARE FOUND PLEASE REPORT THEM AS AN ISSUE WITH A PHOTO FOR INCONSICYS AND A HOW TO RECREATE THE BUG IF ITS A BUG
