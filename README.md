@@ -21,6 +21,11 @@ the one marked non full is up to chapter two and doesnt include the full story b
 clipping trough the bar volume controls not working missing 3ds music desapearing animtion issues still drinking a drink after breaking one level 3 and 4 camera effects are temp place holders the brown gradent is a hopefully temp place holder text clipping into each other the endings look funny i am aware and im working on improving how they look and play out you may encounter a green screen or a anim thats off or somthing off you can enter the door more then once and debug menu is enabled however ill keep that control a secert its there because of how bad i was at the game lol another missing thing is the notes system im working on that too
 
 if you wish to contribute you are more then welcome I made this to be easily readable with almost no magic numbers although there is no comments sorry normally my code would be a mess of magic numbers a spaggitte but i want people to be able to improve upon this code so i made it nice and clean with everything understanble
+# PAST DEV LOGS
+
+https://www.reddit.com/r/3DSPorts/comments/1yxfjed/dsflux_final_dev_log_before_beta_release/
+https://www.reddit.com/r/3DSPorts/comments/1yuzxp4/drunken_goddess_dsflux_externally_early_gameplay/
+https://www.reddit.com/r/3DSPorts/comments/1yuf1l7/drunken_goddess_reflux_portdemakedrunken_goddess/
 
 # COPY RIGHT DISCLAIMER
 All rights to the original game, including its characters, artwork, music, storyline, dialogue, and other original assets, belong to their respective copyright holders.
