@@ -1,2 +1,9 @@
 # Druken-Goddess-Reflux-3ds-port-DS-FLUX-
-This is a port of druken goddess reflux to the 3ds this project is not affiliated with or endorsed by the original developers Full credit goes to the original creators for their work.
+This project is not affiliated with or endorsed by the original developers. Full credit goes to the original creators for their work.
+This is a build of Druken goddess reflux i had demade for the 3ds this project is the aims to have the full game and all 
+
+# GAME ASSETS ARE NOT PROVIDED
+use the installer to build a .cia file to install it onto your 3ds using your legal copy of druken goddess relux on steam NO GAME ASSETS are provided in the build 
+
+# REQUIREMENTS 
+[devkitPro 3ds-dev](https://devkitpro.org/wiki/Getting_Started) Python 3.10 or later Make FFmpeg and curl 6 GB of temporary space.
