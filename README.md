@@ -10,7 +10,7 @@ its only 10,99zł or 4 euro or £3.39 or $2.99 so give it a go
 https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/
 # REQUIREMENTS 
 [devkitPro 3ds-dev](https://devkitpro.org/wiki/Getting_Started) Python 3.10 or later Make FFmpeg and curl 6 GB of temporary space. (for linux)
-for windows just download the .zip extract it and open the .exe and if it doesnt auto fill put in the path of your game and where you want the .cia outputed to and hit Make (untested I use arch linux and dont have a windows pc spare) 
+for windows just download  .exe and if it doesnt auto fill put in the path of your game and where you want the .cia outputed to and hit Make (untested I use arch linux and dont have a windows pc spare) 
 (this should auto download depencys and provide a ultra simple ui for both windows and linux now)
 
 why are there two build installers 
