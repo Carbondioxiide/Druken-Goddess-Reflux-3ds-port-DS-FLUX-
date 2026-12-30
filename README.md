@@ -8,7 +8,9 @@ you are installing this at your own risk be warned
 use the installer to build a .cia file to install it onto your 3ds using your legal copy of druken goddess relux on steam NO GAME ASSETS are provided in the build 
 
 # REQUIREMENTS 
-[devkitPro 3ds-dev](https://devkitpro.org/wiki/Getting_Started) Python 3.10 or later Make FFmpeg and curl 6 GB of temporary space.
+[devkitPro 3ds-dev](https://devkitpro.org/wiki/Getting_Started) Python 3.10 or later Make FFmpeg and curl 6 GB of temporary space. (for linux)
+for windows just download the .zip extract it and open the .exe and if it doesnt auto fill put in the path of your game and where you want the .cia outputed to and hit Make
+
 why are there two build installers 
 
 the one marked full is the experamental part but includes the whole story without the notes (this one is not finish i was ment to finish it but its way over my head if my honest and it will take me a minuim of two to five weeks im so sorry to have disapointed you there are a lot of personal things happening and the break ends very soon meaning i will have little to know time to finish the port)
