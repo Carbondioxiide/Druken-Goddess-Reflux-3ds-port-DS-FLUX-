@@ -18,3 +18,4 @@ the one marked non full is up to chapter two and doesnt include the full story b
 
 # Known issues clipping trough the bar volume controls not working missing 3ds music desapearing animtion issues still drinking a drink after breaking one level 3 and 4 camera effects are temp place holders the brown gradent is a hopefully temp place holder text clipping into each other the endings look funny i am aware and im working on improving how they look and play out you may encounter a green screen or a anim thats off or somthing off you can enter the door more then once and debug menu is enabled however ill keep that control a secert its there because of how bad i was at the game lol another missing thing is the notes system im working on that too
 
+if you wish to contribute you are more then welcome I made this to be easily readable with almost no magic numbers although there is no comments sorry  
