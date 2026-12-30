@@ -6,7 +6,8 @@ you are installing this at your own risk be warned
 
 # GAME ASSETS ARE NOT PROVIDED
 use the installer to build a .cia file to install it onto your 3ds using your legal copy of druken goddess relux on steam NO GAME ASSETS are provided in the build 
-
+its only 10,99zł or 4 euro or £3.39 or $2.99 so give it a go
+https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/
 # REQUIREMENTS 
 [devkitPro 3ds-dev](https://devkitpro.org/wiki/Getting_Started) Python 3.10 or later Make FFmpeg and curl 6 GB of temporary space. (for linux)
 for windows just download the .zip extract it and open the .exe and if it doesnt auto fill put in the path of your game and where you want the .cia outputed to and hit Make
